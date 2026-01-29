@@ -1,0 +1,72 @@
+{
+    "name": "FamilyGoal",
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "description": "Goal title"
+      },
+      "description": {
+        "type": "string",
+        "description": "Goal description"
+      },
+      "target_amount": {
+        "type": "number",
+        "description": "Target amount to save"
+      },
+      "current_amount": {
+        "type": "number",
+        "default": 0,
+        "description": "Current saved amount"
+      },
+      "target_date": {
+        "type": "string",
+        "format": "date",
+        "description": "Target completion date"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "vacation",
+          "home",
+          "education",
+          "emergency",
+          "vehicle",
+          "celebration",
+          "other"
+        ],
+        "description": "Goal category"
+      },
+      "contributors": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "email": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "contributed": {
+              "type": "number"
+            }
+          }
+        },
+        "description": "Family members contributing"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "active",
+          "completed",
+          "paused"
+        ],
+        "default": "active"
+      }
+    },
+    "required": [
+      "title",
+      "target_amount"
+    ]
+  }

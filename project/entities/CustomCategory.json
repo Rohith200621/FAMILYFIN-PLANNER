@@ -1,0 +1,29 @@
+{
+    "name": "CustomCategory",
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "description": "Custom category name"
+      },
+      "icon": {
+        "type": "string",
+        "description": "Icon name for the category"
+      },
+      "color": {
+        "type": "string",
+        "description": "Color code for the category"
+      },
+      "monthly_budget": {
+        "type": "number",
+        "description": "Monthly budget for this category"
+      },
+      "is_active": {
+        "type": "boolean",
+        "default": true
+      }
+    },
+    "required": [
+      "name"
+    ]
+  }

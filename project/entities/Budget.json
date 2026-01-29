@@ -1,0 +1,28 @@
+{
+    "name": "Budget",
+    "type": "object",
+    "properties": {
+      "category": {
+        "type": "string",
+        "description": "Budget category"
+      },
+      "monthly_limit": {
+        "type": "number",
+        "description": "Monthly budget limit"
+      },
+      "is_active": {
+        "type": "boolean",
+        "default": true,
+        "description": "Is budget active"
+      },
+      "alert_threshold": {
+        "type": "number",
+        "default": 80,
+        "description": "Alert when spending reaches this percentage"
+      }
+    },
+    "required": [
+      "category",
+      "monthly_limit"
+    ]
+  }

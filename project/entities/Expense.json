@@ -1,0 +1,79 @@
+{
+    "name": "Expense",
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "description": "Expense title/description"
+      },
+      "amount": {
+        "type": "number",
+        "description": "Expense amount"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "housing",
+          "groceries",
+          "utilities",
+          "transportation",
+          "education",
+          "medical",
+          "repairs",
+          "household",
+          "entertainment",
+          "shopping",
+          "custom"
+        ],
+        "description": "Expense category"
+      },
+      "subcategory": {
+        "type": "string",
+        "description": "Subcategory like rent, emi, fuel, etc."
+      },
+      "date": {
+        "type": "string",
+        "format": "date",
+        "description": "Expense date"
+      },
+      "payment_method": {
+        "type": "string",
+        "enum": [
+          "cash",
+          "card",
+          "upi",
+          "bank_transfer",
+          "auto_debit"
+        ],
+        "description": "Payment method used"
+      },
+      "is_recurring": {
+        "type": "boolean",
+        "default": false,
+        "description": "Is this a recurring expense"
+      },
+      "assigned_to": {
+        "type": "string",
+        "description": "Email of family member responsible"
+      },
+      "is_shared": {
+        "type": "boolean",
+        "default": false,
+        "description": "Is this a shared expense"
+      },
+      "notes": {
+        "type": "string",
+        "description": "Additional notes"
+      },
+      "receipt_url": {
+        "type": "string",
+        "description": "Receipt image URL"
+      }
+    },
+    "required": [
+      "title",
+      "amount",
+      "category",
+      "date"
+    ]
+  }

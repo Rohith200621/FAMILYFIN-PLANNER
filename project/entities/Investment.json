@@ -1,0 +1,76 @@
+{
+    "name": "Investment",
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "description": "Investment/upgrade name"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "appliance",
+          "furniture",
+          "electronics",
+          "solar",
+          "renovation",
+          "vehicle",
+          "other"
+        ],
+        "description": "Investment category"
+      },
+      "target_amount": {
+        "type": "number",
+        "description": "Target amount to save"
+      },
+      "saved_amount": {
+        "type": "number",
+        "default": 0,
+        "description": "Amount saved so far"
+      },
+      "monthly_contribution": {
+        "type": "number",
+        "description": "Monthly saving contribution"
+      },
+      "target_date": {
+        "type": "string",
+        "format": "date",
+        "description": "Target purchase date"
+      },
+      "priority": {
+        "type": "string",
+        "enum": [
+          "low",
+          "medium",
+          "high"
+        ],
+        "default": "medium",
+        "description": "Priority level"
+      },
+      "notes": {
+        "type": "string",
+        "description": "Additional notes"
+      },
+      "comparison_links": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Links to compare prices"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "planning",
+          "saving",
+          "completed"
+        ],
+        "default": "planning"
+      }
+    },
+    "required": [
+      "name",
+      "category",
+      "target_amount"
+    ]
+  }

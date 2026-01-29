@@ -1,0 +1,43 @@
+{
+    "name": "FamilyMessage",
+    "type": "object",
+    "properties": {
+      "message": {
+        "type": "string",
+        "description": "Message content"
+      },
+      "type": {
+        "type": "string",
+        "enum": [
+          "chat",
+          "payment_reminder",
+          "bill_alert",
+          "goal_update",
+          "expense_query"
+        ],
+        "default": "chat",
+        "description": "Message type"
+      },
+      "sender_email": {
+        "type": "string",
+        "description": "Sender's email"
+      },
+      "sender_name": {
+        "type": "string",
+        "description": "Sender's name"
+      },
+      "related_id": {
+        "type": "string",
+        "description": "Related expense/bill/goal ID"
+      },
+      "is_read": {
+        "type": "boolean",
+        "default": false,
+        "description": "Has been read"
+      }
+    },
+    "required": [
+      "message",
+      "sender_email"
+    ]
+  }

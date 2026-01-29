@@ -1,0 +1,92 @@
+{
+    "name": "TravelPlan",
+    "type": "object",
+    "properties": {
+      "destination": {
+        "type": "string",
+        "description": "Travel destination"
+      },
+      "start_date": {
+        "type": "string",
+        "format": "date",
+        "description": "Trip start date"
+      },
+      "end_date": {
+        "type": "string",
+        "format": "date",
+        "description": "Trip end date"
+      },
+      "total_budget": {
+        "type": "number",
+        "description": "Total trip budget"
+      },
+      "transport_budget": {
+        "type": "number",
+        "description": "Transport budget"
+      },
+      "accommodation_budget": {
+        "type": "number",
+        "description": "Accommodation budget"
+      },
+      "food_budget": {
+        "type": "number",
+        "description": "Food budget"
+      },
+      "activities_budget": {
+        "type": "number",
+        "description": "Activities/sightseeing budget"
+      },
+      "saved_amount": {
+        "type": "number",
+        "default": 0,
+        "description": "Amount saved for trip"
+      },
+      "use_emi": {
+        "type": "boolean",
+        "default": false,
+        "description": "Planning to use EMI"
+      },
+      "emi_months": {
+        "type": "number",
+        "description": "Number of EMI months"
+      },
+      "booking_links": {
+        "type": "object",
+        "properties": {
+          "flights": {
+            "type": "string"
+          },
+          "hotels": {
+            "type": "string"
+          },
+          "activities": {
+            "type": "string"
+          }
+        },
+        "description": "Booking portal links"
+      },
+      "travelers": {
+        "type": "number",
+        "description": "Number of travelers"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "planning",
+          "booked",
+          "completed",
+          "cancelled"
+        ],
+        "default": "planning"
+      },
+      "notes": {
+        "type": "string",
+        "description": "Trip notes"
+      }
+    },
+    "required": [
+      "destination",
+      "start_date",
+      "total_budget"
+    ]
+  }

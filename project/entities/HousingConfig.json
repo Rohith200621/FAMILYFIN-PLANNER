@@ -1,0 +1,42 @@
+{
+    "name": "HousingConfig",
+    "type": "object",
+    "properties": {
+      "housing_type": {
+        "type": "string",
+        "enum": [
+          "rent",
+          "emi",
+          "owned"
+        ],
+        "description": "Housing situation type"
+      },
+      "monthly_amount": {
+        "type": "number",
+        "description": "Monthly rent or EMI amount"
+      },
+      "emi_remaining_months": {
+        "type": "number",
+        "description": "Remaining EMI months"
+      },
+      "emi_start_date": {
+        "type": "string",
+        "format": "date"
+      },
+      "landlord_name": {
+        "type": "string",
+        "description": "Landlord name for rent"
+      },
+      "bank_name": {
+        "type": "string",
+        "description": "Bank name for home loan"
+      },
+      "loan_account_number": {
+        "type": "string",
+        "description": "Loan account number"
+      }
+    },
+    "required": [
+      "housing_type"
+    ]
+  }
